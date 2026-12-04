@@ -43,7 +43,10 @@ NK 311 · Dendritic cells 142 · Platelets 17.
 | 8 | 41,181 | 15,616 | 337 | 2 |
 | 9 | 15,616 | 41,181 | 2 | 337 |
 
-**Totals: 451,196 significant DE 31-mers, 3,707 contigs.**
+**Row totals: 451,196 significant DE 31-mers, 3,707 contigs — but these sum over
+bipartition-arms and so double-count.** The same k-mer or contig recurs in many
+contrasts. The distinct counts are **75,179 significant 31-mers** and **1,838
+distinct contig sequences**; those are the figures to cite.
 
 ### Caveats on reading this table
 
@@ -60,8 +63,9 @@ NK 311 · Dendritic cells 142 · Platelets 17.
 ## Why the subset was misleading
 
 The 523-cell run produced 61,851 significant k-mers but only **24** contigs.
-At 5,580 cells the same pipeline produces 451,196 k-mers and **3,707** contigs.
-Going 10.7× in cells multiplied significant k-mers by 7.3× but contigs by 154×.
+At 5,580 cells the same pipeline produces 451,196 k-mers and 3,707 contigs on the
+same summed basis (75,179 and 1,838 distinct). Going 10.7× in cells multiplied
+summed significant k-mers by 7.3× but contigs by 154×.
 
 That super-linear jump is consistent with per-cell k-mer coverage being too
 sparse at 523 cells for 31-mers to chain into contigs at the 27-mer overlap
@@ -71,18 +75,20 @@ the subsample, not of scKAR, and should not be cited as the latter.
 
 ## Contig annotation
 
-All 3,707 contigs were mapped to hg38 with BLAT (`-minScore=20`; contigs average
+All 3,707 contig rows were mapped to hg38 with BLAT (`-minScore=20`; contigs average
 ~51 bp, so the default minimum would discard most of them) and assigned genes by
 interval overlap against GENCODE v41.
 
 ![Annotation](results/v3_annotation.png)
 
-| | contigs | |
+| | contig rows (summed) | distinct sequences |
 |---|---|---|
-| assembled | 3,707 | |
-| placed on hg38 | 3,247 | 87.6% of assembled |
-| map to a single locus | 442 | 13.6% of placed |
-| overlap a GENCODE gene | 855 | 26.3% of placed |
+| assembled | 3,707 | 1,838 |
+| placed on hg38 | 3,247 (87.6%) | 1,596 |
+| map to a single locus | 442 (13.6% of placed) | 286 |
+| overlap a GENCODE gene | 855 (26.3% of placed) | 550 |
+| best locus on `chrUn_GL000220v1` | 2,147 (66.1% of placed) | 911 (57.1%) |
+| off rDNA scaffold and chrM | 1,014 | 617 |
 
 **Two-thirds of placed contigs are rDNA-scaffold sequence.** 2,147 of 3,247
 (66.1%) have their best locus on `chrUn_GL000220v1`, the unplaced scaffold that
