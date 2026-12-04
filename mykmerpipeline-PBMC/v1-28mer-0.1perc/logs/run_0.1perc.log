@@ -1,0 +1,28 @@
+Total barcodes: 5562
+Original k-mers: 26493145
+Min barcodes per k-mer: 5
+K-mers kept: 2989019 / 26493145 (0.1128)
+Done. Files written to: /u/scratch/m/mhuang/scripts/bkc_counts/matrix_thresh0001
+	Command being timed: "/u/scratch/m/mhuang/claude/scKAR/envs/sckar_py/bin/python3 /u/scratch/m/mhuang/scripts/0_txt_to_mtx.py /u/scratch/m/mhuang/scripts/bkc_counts/bkc_output_28.txt 0.001 thresh0001"
+	User time (seconds): 1582.65
+	System time (seconds): 179.48
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:38.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 80560812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 95985511
+	Voluntary context switches: 36958
+	Involuntary context switches: 2545
+	Swaps: 0
+	File system inputs: 34187328
+	File system outputs: 9237392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
