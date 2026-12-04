@@ -1,5 +1,12 @@
 # scKAR on PBMC — v4, 5,580 cells clustered on scKAR's own k-mers
 
+> **Corrected 2026-12-04 — the result below is an artifact.** v4's matrix builder
+> filtered each adjacency chunk independently, so every feature was confined to one
+> ~700-cell block and the 15 clusters track chunk boundaries rather than cells. With a
+> chunk-merging builder the same configuration reaches ARI 0.359 (0.423 without
+> reference subtraction), not 0.050. See `../v5-5580bc-noreffilter/`. The DE, contig and
+> annotation numbers here inherit the same artifact and have not been recomputed.
+
 Identical to `../v3-5580bc/` in every respect except one: cells are clustered on
 **scKAR's own reference-subtracted 31-mer abundance** (`MODE=KMER_ABUNDANCE`)
 rather than on the CellRanger gene-expression matrix. Same 5,580 UMI-deduplicated

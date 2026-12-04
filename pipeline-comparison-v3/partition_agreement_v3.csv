@@ -1,8 +1,21 @@
-partition,reference,ARI,NMI
-scKAR v3 (gene-expr clustering),standard cell type,0.4302,0.6923
-scKAR v4 (k-mer clustering),standard cell type,0.0277,0.0836
-scKAR v3,standard cluster,0.8005,0.8459
-scKAR v4,standard cluster,0.0495,0.124
-k-mer pipeline,standard cluster,0.5562,0.6042
-scKAR v4,scKAR v3,0.0516,0.13
-scKAR v4,k-mer pipeline,0.0605,0.1471
+partition,reference,n,ARI,NMI
+scKAR v3 (gene-expr clustering),standard cluster,5497,0.8005,0.8459
+scKAR v3 (gene-expr clustering),standard general cell type,5497,0.4302,0.6923
+scKAR v3 (gene-expr clustering),standard fine cell type,5497,0.6745,0.8053
+k-mer pipeline,standard cluster,5497,0.5562,0.6042
+scKAR v5 no ref-subtraction,standard cluster,5497,0.4228,0.5667
+scKAR v5 no ref-subtraction,standard general cell type,5497,0.3205,0.5211
+scKAR v5 no ref-subtraction,standard fine cell type,5497,0.3347,0.5089
+scKAR v5 no ref-subtraction,k-mer pipeline cluster,5497,0.6112,0.719
+scKAR v5 no ref-subtraction,scKAR v3 (gene-expr clustering),5497,0.4128,0.5856
+scKAR v5 ref-subtracted,standard cluster,5497,0.3593,0.4822
+scKAR v5 ref-subtracted,standard general cell type,5497,0.3267,0.4657
+scKAR v5 ref-subtracted,standard fine cell type,5497,0.2964,0.4285
+scKAR v5 ref-subtracted,k-mer pipeline cluster,5497,0.5178,0.6084
+scKAR v5 ref-subtracted,scKAR v3 (gene-expr clustering),5497,0.3504,0.4786
+scKAR v4 ref-subtracted (per-chunk),standard cluster,5497,0.0495,0.124
+scKAR v4 ref-subtracted (per-chunk),standard general cell type,5497,0.0277,0.0836
+scKAR v4 ref-subtracted (per-chunk),standard fine cell type,5497,0.0296,0.0839
+scKAR v4 ref-subtracted (per-chunk),k-mer pipeline cluster,5497,0.0605,0.1471
+scKAR v4 ref-subtracted (per-chunk),scKAR v3 (gene-expr clustering),5497,0.0516,0.13
+scKAR v5 no ref-subtraction,scKAR v5 ref-subtracted,5497,0.5898,0.6504
