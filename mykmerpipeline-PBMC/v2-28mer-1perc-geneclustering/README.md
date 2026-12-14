@@ -6,7 +6,7 @@ been run and `results/` and `comparison/` are empty.
 ## What changes
 
 The k-mer count matrix is built exactly as in the default arm
-(`../mykmerpipeline-PBMC/v1-28mer-1perc/`, BKC k = 28, `min_frac = 0.01`), but the
+(`../v1-28mer-1perc/`, BKC k = 28, `min_frac = 0.01`), but the
 rows are **collapsed to genes before clustering** instead of being clustered as
 individual 28-mers.
 
@@ -46,11 +46,11 @@ quantification rather than to the feature granularity.
 
 ## Comparison targets
 
-- `../standard-gene-based-pipeline-PBMC/` — same feature space (genes), different
+- `../../standard-gene-based-pipeline-PBMC/` — same feature space (genes), different
   quantification. The most direct comparison this repo supports; per-barcode
   partition agreement and a gene-level overlap of cluster markers are both
   well defined.
-- `../mykmerpipeline-PBMC/v1-28mer-1perc/` — same counts, k-mer features. Isolates
+- `../v1-28mer-1perc/` — same counts, k-mer features. Isolates
   the effect of the collapse.
 
 Join on barcode via the standard arm's `metadata/umap_coords.csv`.

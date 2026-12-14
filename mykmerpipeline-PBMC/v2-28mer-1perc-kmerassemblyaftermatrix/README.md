@@ -31,7 +31,7 @@ leaves 474,583 28-mers at a 1% floor, within reach of the default arm's
   inert on the full retained set, which includes k-mers that overlap without
   co-varying; the sweep should be rerun rather than assumed.
 - **Prevalence floor.** 1% matches the default arm. A 0.1% variant is already
-  built at `../mykmerpipeline-PBMC/v1-28mer-0.1perc/` (2,989,019 k-mers) if the
+  built at `../v1-28mer-0.1perc/` (2,989,019 k-mers) if the
   arm is to be repeated at the lower floor.
 
 ## Why
@@ -52,8 +52,8 @@ would have bridged two otherwise disconnected unitigs.
 
 ## Comparison targets
 
-- `../mykmerpipeline-PBMC/v1-28mer-1perc/` — the primary comparison. Identical up
+- `../v1-28mer-1perc/` — the primary comparison. Identical up
   to the matrix; assembly inserted before clustering instead of after.
-- `../mykmerpipeline-PBMC-kmerassemblybeforematrix/` — same assembly, applied to
+- `../v2-28mer-1perc-kmerassemblybeforematrix/` — same assembly, applied to
   unfiltered k-mers. The pair brackets the filter.
-- `../standard-gene-based-pipeline-PBMC/` — reference partition, per-barcode.
+- `../../standard-gene-based-pipeline-PBMC/` — reference partition, per-barcode.

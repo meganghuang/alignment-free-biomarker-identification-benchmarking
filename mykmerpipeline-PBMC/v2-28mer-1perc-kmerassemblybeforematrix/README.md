@@ -53,9 +53,9 @@ removing that changes the partition.
 
 ## Comparison targets
 
-- `../mykmerpipeline-PBMC/v1-28mer-1perc/` — the primary comparison. Same data,
+- `../v1-28mer-1perc/` — the primary comparison. Same data,
   same k, assembly moved from last step to first.
-- `../mykmerpipeline-PBMC-kmerassemblyaftermatrix/` — same assembly, applied after
+- `../v2-28mer-1perc-kmerassemblyaftermatrix/` — same assembly, applied after
   the matrix and the prevalence filter. Isolates what the filter removes before
   assembly can use it.
-- `../standard-gene-based-pipeline-PBMC/` — reference partition, per-barcode.
+- `../../standard-gene-based-pipeline-PBMC/` — reference partition, per-barcode.
