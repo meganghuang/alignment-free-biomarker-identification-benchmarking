@@ -1,0 +1,10 @@
+arm,reference,n_shared,n_clusters_arm,n_groups_ref,ARI,NMI
+geneclustering,standard_CellType,4436,7,14,0.5445,0.6682
+geneclustering,standard_GeneralCellType,4436,7,6,0.5816,0.7154
+geneclustering,v1_28mer_1perc,4428,7,8,0.7613,0.7745
+kmerassemblybeforematrix,standard_CellType,5493,9,14,0.4253,0.5588
+kmerassemblybeforematrix,standard_GeneralCellType,5493,9,6,0.4883,0.6247
+kmerassemblybeforematrix,v1_28mer_1perc,5526,9,8,0.7453,0.7875
+kmerassemblyaftermatrix,standard_CellType,5497,7,14,0.3774,0.5215
+kmerassemblyaftermatrix,standard_GeneralCellType,5497,7,6,0.4377,0.5831
+kmerassemblyaftermatrix,v1_28mer_1perc,5522,7,8,0.6105,0.6977

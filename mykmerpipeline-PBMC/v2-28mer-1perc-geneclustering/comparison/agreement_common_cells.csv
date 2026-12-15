@@ -1,0 +1,5 @@
+arm,n_common,n_clusters,ARI_CellType,NMI_CellType,ARI_GeneralCellType,NMI_GeneralCellType
+v1,4421,8,0.5446,0.6374,0.5673,0.6667
+geneclustering,4421,7,0.546,0.6694,0.5812,0.7159
+kmerassemblybeforematrix,4421,9,0.5185,0.6389,0.6475,0.7269
+kmerassemblyaftermatrix,4421,7,0.4939,0.6076,0.5951,0.6947

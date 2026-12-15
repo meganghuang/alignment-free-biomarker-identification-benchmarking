@@ -1,0 +1,16 @@
+{
+ "k": 28,
+ "n_records": 348941465,
+ "n_dropped": 0,
+ "n_cells": 5562,
+ "n_kmers_total": 26493145,
+ "n_unitigs": 1213791,
+ "kmers_collapsed": 25279354,
+ "max_contig_len": 1065,
+ "n_multi_kmer": 939212,
+ "min_frac": 0.01,
+ "min_cells": 55,
+ "n_contigs_retained": 97175,
+ "matrix_nnz": 106168378,
+ "gate": "none (no count matrix at assembly time)"
+}

@@ -1,0 +1,13 @@
+{
+ "n_kmers": 474583,
+ "n_cells": 5562,
+ "n_unaligned": 123015,
+ "n_aligned_no_gene": 1643,
+ "n_multi_gene": 146881,
+ "n_over_max_loci": 0,
+ "n_assigned": 203044,
+ "max_loci_cutoff": 100,
+ "n_genes": 1599,
+ "matrix_nnz": 1336907,
+ "n_symbol_resolved": 1599
+}

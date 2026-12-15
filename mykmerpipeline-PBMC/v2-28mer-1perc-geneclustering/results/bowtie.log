@@ -1,0 +1,5 @@
+# reads processed: 474583
+# reads with at least one alignment: 408509 (86.08%)
+# reads that failed to align: 66074 (13.92%)
+# reads with alignments suppressed due to -m: 56941 (12.00%)
+Reported 844138 alignments
